@@ -62,7 +62,7 @@ GreenCode-Sentinel/
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Man-mutsv23/GreenCode-Sentinel.git
 cd GreenCode-Sentinel
 
 # Create virtual environment (recommended)
